@@ -1,0 +1,5 @@
+{
+  "name": "Aplikasi Guru Piket",
+  "description": "Aplikasi untuk merekapitulasi kehadiran Kegiatan Belajar Mengajar (KBM) untuk guru dan siswa di MTS Daarul Ma'arif. Dilengkapi dengan dashboard, statistik, dan fitur ekspor data.",
+  "requestFramePermissions": []
+}
